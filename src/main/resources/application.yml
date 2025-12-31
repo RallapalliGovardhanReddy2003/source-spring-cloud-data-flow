@@ -1,0 +1,7 @@
+spring:
+  cloud:
+    function:
+      definition: source
+    stream:
+      poller:
+        fixed-delay: 1000
